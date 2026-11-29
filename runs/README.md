@@ -130,3 +130,5 @@ sweeps* were taken while the US cash market was closed for the weekend.
 | 2026-11-27 | solana | 2 | 0 | 12 | 19 | 1 | 0 | 0 | 0 |
 | 2026-11-28 | bitget | 3 | 3 | 42 | 1 | 5 | 0 | 0 | 0 |
 | 2026-11-28 | solana | 3 | 3 | 21 | 21 | 6 | 0 | 0 | 0 |
+| 2026-11-29 | bitget | 1 | 1 | 14 | 0 | 2 | 0 | 0 | 0 |
+| 2026-11-29 | solana | 1 | 1 | 5 | 8 | 3 | 0 | 0 | 0 |
