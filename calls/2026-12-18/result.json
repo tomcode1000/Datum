@@ -1,0 +1,308 @@
+{
+ "scored_at": 1797891134078,
+ "monday": {
+  "at": 1797891134078,
+  "venues": {
+   "solana": {
+    "TSLA": {
+     "verdict": "LAGGED",
+     "deviation_bps": -31.89035197540324,
+     "expected_bps": 25.61593718764332,
+     "reference": 391.59,
+     "pool": 390.34120570699514,
+     "session": "overnight"
+    },
+    "NVDA": {
+     "verdict": "OK",
+     "deviation_bps": 17.997297334382267,
+     "expected_bps": 24.55039941113112,
+     "reference": 141.34,
+     "pool": 141.59437380052415,
+     "session": "overnight"
+    },
+    "HOOD": {
+     "verdict": "LAGGED",
+     "deviation_bps": -99.16218194836901,
+     "expected_bps": 49.779209612673036,
+     "reference": 75.344,
+     "pool": 74.5968724563282,
+     "session": "overnight"
+    },
+    "PLTR": {
+     "verdict": "OK",
+     "deviation_bps": -29.013963772069886,
+     "expected_bps": 76.0405359133362,
+     "reference": 206.14,
+     "pool": 205.54190615080253,
+     "session": "overnight"
+    },
+    "COIN": {
+     "verdict": "LAGGED",
+     "deviation_bps": -130.11384791139614,
+     "expected_bps": 44.94368260646189,
+     "reference": 97.242,
+     "pool": 95.97674692014,
+     "session": "overnight"
+    },
+    "META": {
+     "verdict": "OK",
+     "deviation_bps": 56.12517252527649,
+     "expected_bps": 67.78489028959058,
+     "reference": 722.58,
+     "pool": 726.6354927163314,
+     "session": "overnight"
+    },
+    "AAPL": {
+     "verdict": "OK",
+     "deviation_bps": 25.084508550075046,
+     "expected_bps": 70.20052536318913,
+     "reference": 342.11,
+     "pool": 342.9681661220066,
+     "session": "overnight"
+    },
+    "MSFT": {
+     "verdict": "LAGGED",
+     "deviation_bps": 69.41885302576,
+     "expected_bps": 11.995748630149894,
+     "reference": 459.95,
+     "pool": 463.14292014491986,
+     "session": "overnight"
+    },
+    "GOOGL": {
+     "verdict": "OK",
+     "deviation_bps": -22.392797455811355,
+     "expected_bps": 54.12741081061309,
+     "reference": 290.7,
+     "pool": 290.04904137795955,
+     "session": "overnight"
+    },
+    "AMZN": {
+     "verdict": "OK",
+     "deviation_bps": -33.864067415544376,
+     "expected_bps": 59.49755697559738,
+     "reference": 268.76,
+     "pool": 267.84986932413983,
+     "session": "overnight"
+    },
+    "MSTR": {
+     "verdict": "OK",
+     "deviation_bps": -10.73076821565655,
+     "expected_bps": 34.64426812456178,
+     "reference": 58.638,
+     "pool": 58.57507692133703,
+     "session": "overnight"
+    },
+    "CRCL": {
+     "verdict": "LAGGED",
+     "deviation_bps": -14.376440695476056,
+     "expected_bps": 11.995748630149894,
+     "reference": 46.55,
+     "pool": 46.48307766856256,
+     "session": "overnight"
+    },
+    "GME": {
+     "verdict": "OK",
+     "deviation_bps": -20.364167166208034,
+     "expected_bps": 47.94499817349298,
+     "reference": 20.42,
+     "pool": 20.378416370646605,
+     "session": "overnight"
+    },
+    "SPCX": {
+     "verdict": "LAGGED",
+     "deviation_bps": -100.76028552451488,
+     "expected_bps": 42.54192853357645,
+     "reference": 152.96,
+     "pool": 151.41877067261703,
+     "session": "overnight"
+    },
+    "AVGO": {
+     "verdict": "LAGGED",
+     "deviation_bps": 136.58964581730436,
+     "expected_bps": 90.20819509156135,
+     "reference": 396.5,
+     "pool": 401.91577945665614,
+     "session": "overnight"
+    },
+    "STRC": {
+     "verdict": "LAGGED",
+     "deviation_bps": 1134.4307391862917,
+     "expected_bps": 71.89251949601075,
+     "reference": 96.651,
+     "pool": 107.61538653730943,
+     "session": "overnight"
+    }
+   },
+   "bitget": {
+    "TSLA": {
+     "verdict": "OK",
+     "deviation_bps": 0.5107513151858534,
+     "expected_bps": 27.67254013900017,
+     "reference": 391.58,
+     "pool": 391.6,
+     "session": "overnight"
+    },
+    "NVDA": {
+     "verdict": "OK",
+     "deviation_bps": 3.5375689825944967,
+     "expected_bps": 26.907633779895082,
+     "reference": 141.34,
+     "pool": 141.39,
+     "session": "overnight"
+    },
+    "HOOD": {
+     "verdict": "OK",
+     "deviation_bps": 7.301692665115933,
+     "expected_bps": 19.63507064167101,
+     "reference": 75.325,
+     "pool": 75.38,
+     "session": "overnight"
+    },
+    "PLTR": {
+     "verdict": "OK",
+     "deviation_bps": 0.0,
+     "expected_bps": 17.316661948587587,
+     "reference": 206.12,
+     "pool": 206.12,
+     "session": "overnight"
+    },
+    "COIN": {
+     "verdict": "OK",
+     "deviation_bps": -15.631105900743014,
+     "expected_bps": 19.707037527074785,
+     "reference": 97.242,
+     "pool": 97.09,
+     "session": "overnight"
+    },
+    "META": {
+     "verdict": "OK",
+     "deviation_bps": -1.10714384566446,
+     "expected_bps": 18.415794076734073,
+     "reference": 722.58,
+     "pool": 722.5,
+     "session": "overnight"
+    },
+    "AAPL": {
+     "verdict": "OK",
+     "deviation_bps": 2.9230364502641493,
+     "expected_bps": 28.209848698969786,
+     "reference": 342.11,
+     "pool": 342.21,
+     "session": "overnight"
+    },
+    "MSFT": {
+     "verdict": "OK",
+     "deviation_bps": 2.826394173278679,
+     "expected_bps": 18.077573057641583,
+     "reference": 459.95,
+     "pool": 460.08,
+     "session": "overnight"
+    },
+    "GOOGL": {
+     "verdict": "OK",
+     "deviation_bps": -3.439972480219211,
+     "expected_bps": 26.852008469096504,
+     "reference": 290.7,
+     "pool": 290.6,
+     "session": "overnight"
+    },
+    "AMZN": {
+     "verdict": "OK",
+     "deviation_bps": -1.1162375353468423,
+     "expected_bps": 17.733739968080275,
+     "reference": 268.76,
+     "pool": 268.73,
+     "session": "overnight"
+    },
+    "MSTR": {
+     "verdict": "OK",
+     "deviation_bps": -4.775060540945786,
+     "expected_bps": 24.899813452650314,
+     "reference": 58.638,
+     "pool": 58.61,
+     "session": "overnight"
+    },
+    "CRCL": {
+     "verdict": "OK",
+     "deviation_bps": 10.741138560688146,
+     "expected_bps": 23.990000015720792,
+     "reference": 46.55,
+     "pool": 46.6,
+     "session": "overnight"
+    },
+    "GME": {
+     "verdict": "OK",
+     "deviation_bps": 9.794319294809117,
+     "expected_bps": 22.20688353237325,
+     "reference": 20.42,
+     "pool": 20.44,
+     "session": "overnight"
+    },
+    "SPCX": {
+     "verdict": "OK",
+     "deviation_bps": -2.6150627615073585,
+     "expected_bps": 27.86636180916737,
+     "reference": 152.96,
+     "pool": 152.92,
+     "session": "overnight"
+    },
+    "AVGO": {
+     "verdict": "OK",
+     "deviation_bps": 0.0,
+     "expected_bps": 26.716177799552682,
+     "reference": 396.5,
+     "pool": 396.5,
+     "session": "overnight"
+    },
+    "STRC": {
+     "verdict": "OK",
+     "deviation_bps": 0.0,
+     "expected_bps": 22.759514273198246,
+     "reference": 96.65,
+     "pool": 96.65,
+     "session": "overnight"
+    }
+   }
+  }
+ },
+ "results": {
+  "solana": {
+   "friday_close_median_bps": 30.3,
+   "weekend_median_bps": 36.5,
+   "monday_median_bps": 32.9,
+   "weekend_ticker_hours": 192,
+   "outside_band_before_open": [
+    "NVDA",
+    "HOOD",
+    "PLTR",
+    "MSFT",
+    "MSTR",
+    "CRCL",
+    "AVGO",
+    "STRC"
+   ],
+   "closer_after_open": [
+    "NVDA",
+    "PLTR",
+    "MSFT",
+    "MSTR",
+    "CRCL",
+    "STRC"
+   ],
+   "drift": true,
+   "convergence": true,
+   "pullback": true
+  },
+  "bitget": {
+   "friday_close_median_bps": 5.6,
+   "weekend_median_bps": 5.9,
+   "monday_median_bps": 2.9,
+   "weekend_ticker_hours": 192,
+   "outside_band_before_open": [],
+   "closer_after_open": [],
+   "drift": true,
+   "convergence": true,
+   "pullback": null
+  }
+ }
+}
